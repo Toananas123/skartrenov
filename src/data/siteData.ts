@@ -10,7 +10,7 @@ export const SITE_INFO = {
   tva: 'FR93 880 842 380',
   ape: '43.33Z — Travaux de revêtement des sols et des murs',
   foundingDate: '21 janvier 2020',
-  slogan: 'Révélez le potentiel de votre bien avec une rénovation sur mesure.',
+  slogan: 'Nous créerons la rénovation de vos rêves.',
   valueProposition:
     'Un projet de rénovation ? SKartRenov vous accompagne dans vos travaux intérieurs et extérieurs, de la préparation du chantier aux finitions. Présentez-nous votre projet et demandez votre devis.',
   shortIntro:

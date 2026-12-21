@@ -54,7 +54,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
             </p>
 
             <h1 className="font-display font-bold text-4xl sm:text-5xl lg:text-[56px] leading-[1.08] tracking-tight text-white mb-6">
-              Entreprise de rénovation à Boissy-Saint-Léger et dans le Val-de-Marne.
+              Nous créerons la rénovation de vos rêves.
             </h1>
 
             <p className="text-base sm:text-lg text-neutral-100 leading-relaxed max-w-xl mb-9 font-normal">
