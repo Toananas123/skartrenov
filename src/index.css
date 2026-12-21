@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  /* Palette officielle SKartRenov : noirs clairs (charcoal) et orange */
+  --color-charcoal-950: #1b1c1e;
+  --color-charcoal-900: #232323;
+  --color-charcoal-800: #2a2b2e;
+  --color-charcoal-700: #36383c;
+  --color-charcoal-600: #4a4d52;
+  --color-brand-orange: #f96d14;
+  --color-brand-orange-hover: #e05a08;
+  --color-brand-orange-dark: #c2410c;
+  --color-brand-orange-light: #fb923c;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: "Manrope", system-ui, -apple-system, sans-serif;
+    color: #232323;
+    background-color: #ffffff;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Manrope", system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2 {
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-reveal {
+  animation: fadeSlideIn 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-reveal {
+    animation: none;
+  }
+}
